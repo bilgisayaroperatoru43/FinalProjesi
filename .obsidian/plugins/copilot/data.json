@@ -1,0 +1,1076 @@
+{
+  "userId": "2e88b988-0bce-400d-b136-53e95bb795ec",
+  "isPaidUser": false,
+  "isPlusUser": false,
+  "entitlementToken": "",
+  "entitlementExpiresAt": 0,
+  "plusLicenseKey": "",
+  "openAIApiKey": "",
+  "openAIOrgId": "",
+  "huggingfaceApiKey": "",
+  "cohereApiKey": "",
+  "anthropicApiKey": "",
+  "googleApiKey": "",
+  "openRouterAiApiKey": "",
+  "xaiApiKey": "",
+  "mistralApiKey": "",
+  "deepseekApiKey": "",
+  "siliconflowApiKey": "",
+  "defaultChainType": "llm_chain",
+  "defaultModelKey": "",
+  "contextTurns": 15,
+  "userSystemPrompt": "",
+  "openAIProxyBaseUrl": "",
+  "stream": true,
+  "copilotFolder": "copilot",
+  "copilotRootHistory": [
+    "copilot"
+  ],
+  "upgradedToV8FromLegacy": false,
+  "defaultSaveFolder": "copilot/copilot-conversations",
+  "defaultConversationTag": "copilot-conversation",
+  "autosaveChat": true,
+  "autoAttachActiveNote": true,
+  "defaultOpenArea": "view",
+  "defaultSendShortcut": "enter",
+  "customPromptsFolder": "copilot/copilot-custom-prompts",
+  "qaExclusions": "copilot",
+  "qaInclusions": "",
+  "chatNoteContextPath": "",
+  "chatNoteContextTags": [],
+  "debug": false,
+  "maxSourceChunks": 30,
+  "enableInlineCitations": true,
+  "groqApiKey": "",
+  "activeModels": [],
+  "lexicalSearchRamLimit": 100,
+  "promptUsageTimestamps": {},
+  "promptSortStrategy": "timestamp",
+  "chatHistorySortStrategy": "recent",
+  "projectsFolder": "copilot/projects",
+  "defaultConversationNoteName": "{$topic}@{$date}_{$time}",
+  "inlineEditCommands": [],
+  "projectList": [],
+  "lastDismissedVersion": null,
+  "lastShownStartupVersion": null,
+  "passMarkdownImages": true,
+  "enableAutonomousAgent": true,
+  "enableCustomPromptTemplating": true,
+  "enableSelfHostMode": false,
+  "enableMiyo": false,
+  "enableMiyoSearchSkill": true,
+  "miyoSearchAll": false,
+  "miyoExtraSearchFolders": [],
+  "miyoSearchMaxResults": 20,
+  "miyoSearchMaxVariants": 2,
+  "relevantNotesLiveUpdate": true,
+  "miyoServerUrl": "",
+  "selfHostSearchProvider": "firecrawl",
+  "firecrawlApiKey": "",
+  "perplexityApiKey": "",
+  "parallelApiKey": "",
+  "exaApiKey": "",
+  "supadataApiKey": "",
+  "enableMiyoDocumentProcessing": true,
+  "enableLexicalBoosts": true,
+  "suggestedDefaultCommands": false,
+  "autonomousAgentEnabledToolIds": [
+    "localSearch",
+    "readNote",
+    "webSearch",
+    "pomodoro",
+    "youtubeTranscription",
+    "writeFile",
+    "editFile",
+    "updateMemory"
+  ],
+  "reasoningEffort": "low",
+  "verbosity": "medium",
+  "memoryFolderName": "copilot/memory",
+  "enableRecentConversations": true,
+  "maxRecentConversations": 30,
+  "enableSavedMemory": true,
+  "quickCommandIncludeNoteContext": true,
+  "autoAcceptEdits": false,
+  "diffViewMode": "split",
+  "userSystemPromptsFolder": "copilot/system-prompts",
+  "defaultSystemPromptTitle": "",
+  "autoCompactThreshold": 128000,
+  "convertedDocOutputFolder": "",
+  "agentMode": {
+    "byok": {},
+    "activeBackend": "opencode",
+    "backends": {},
+    "debugFullFrames": true,
+    "offerFeedbackCards": true,
+    "notificationSound": true,
+    "notificationSoundId": "piano",
+    "skills": {
+      "folder": "copilot/skills",
+      "builtinPreferences": {
+        "copilot-web-search": {
+          "disabled": true
+        },
+        "copilot-web-fetch": {
+          "disabled": true
+        },
+        "json-canvas": {
+          "disabledAgents": [
+            "claude",
+            "codex"
+          ]
+        }
+      }
+    },
+    "deviceProfiles": {
+      "3a9bf2fc-ce4d-4982-91e2-51354716e8d9": {
+        "opencode": {
+          "binaryPath": "C:\\Users\\canmo\\.obsidian-copilot\\opencode\\2.2.7\\bin\\opencode.exe",
+          "binaryVersion": "2.2.7",
+          "binarySource": "managed",
+          "probeSessionId": "ses_db2d1b9b9ffeYN4IRIdXblXa2Z"
+        }
+      }
+    }
+  },
+  "providers": {
+    "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f": {
+      "providerType": "openai-compatible",
+      "displayName": "OpenCode",
+      "origin": {
+        "kind": "agent",
+        "agentType": "opencode"
+      },
+      "requiresApiKey": false,
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "addedAt": 1796591208021,
+      "apiKeyKeychainId": null
+    }
+  },
+  "configuredModels": [
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/chat-latest",
+        "displayName": "openai/Chat Latest"
+      },
+      "configuredModelId": "f4094374-8a4e-4058-a69f-e59cefbad42f",
+      "configuredAt": 1796591213031
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5-search-api",
+        "displayName": "openai/GPT-5 Search API"
+      },
+      "configuredModelId": "e89ad746-0dd5-4dbe-841f-3e34a6849129",
+      "configuredAt": 1796591213034
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.2",
+        "displayName": "openai/GPT-5.2"
+      },
+      "configuredModelId": "4e332aa0-cc6e-4f78-a623-f90d9e07bee5",
+      "configuredAt": 1796591213036
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.2-fast",
+        "displayName": "openai/GPT-5.2 Fast"
+      },
+      "configuredModelId": "8cb34658-43e7-482f-9191-5291b6d8ff9f",
+      "configuredAt": 1796591213036
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.2-flex",
+        "displayName": "openai/GPT-5.2 Flex"
+      },
+      "configuredModelId": "c8af868f-cdac-4782-8f4f-0c3faa526577",
+      "configuredAt": 1796591213036
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.2-pro",
+        "displayName": "openai/GPT-5.2 Pro"
+      },
+      "configuredModelId": "9d6330d6-ab51-43a9-a0c0-5073a1e1671c",
+      "configuredAt": 1796591213037
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.4",
+        "displayName": "openai/GPT-5.4"
+      },
+      "configuredModelId": "418ad0dd-43b8-4833-b5b5-0ba1f43e6280",
+      "configuredAt": 1796591213037
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.4-fast",
+        "displayName": "openai/GPT-5.4 Fast"
+      },
+      "configuredModelId": "20eb114c-f835-47b6-8d94-65563b2e932e",
+      "configuredAt": 1796591213037
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.4-mini",
+        "displayName": "openai/GPT-5.4 mini"
+      },
+      "configuredModelId": "fb01e606-9297-4d66-96ce-9fbcdf4ef7cf",
+      "configuredAt": 1796591213037
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.4-mini-fast",
+        "displayName": "openai/GPT-5.4 mini Fast"
+      },
+      "configuredModelId": "74b60429-9709-4cb2-84a8-154d3c61743f",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.4-mini-flex",
+        "displayName": "openai/GPT-5.4 mini Flex"
+      },
+      "configuredModelId": "3521bf09-2b3e-479f-9e39-ab01abc18e1f",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.4-pro",
+        "displayName": "openai/GPT-5.4 Pro"
+      },
+      "configuredModelId": "dcbdded5-77a4-466a-ad02-030115982b21",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.5",
+        "displayName": "openai/GPT-5.5"
+      },
+      "configuredModelId": "c1615bc7-6bc1-40ad-9e54-8100b090ceef",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.5-fast",
+        "displayName": "openai/GPT-5.5 Fast"
+      },
+      "configuredModelId": "595d09eb-a6a3-4618-bf5f-d6cd3d641731",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.5-pro",
+        "displayName": "openai/GPT-5.5 Pro"
+      },
+      "configuredModelId": "918cb278-4399-460d-a8ca-0162fc2de057",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6",
+        "displayName": "openai/GPT-5.6"
+      },
+      "configuredModelId": "220159ba-4301-4521-b54a-acd1ace4138c",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-cyber",
+        "displayName": "openai/GPT-5.6 Cyber"
+      },
+      "configuredModelId": "c8a1ddbe-a38e-4bfd-b566-13c6d4b5dc07",
+      "configuredAt": 1796591213038
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-fast",
+        "displayName": "openai/GPT-5.6 Fast"
+      },
+      "configuredModelId": "7ae08600-6288-49bb-8cd1-6fe3c0dfb8c7",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-luna",
+        "displayName": "openai/GPT-5.6 Luna"
+      },
+      "configuredModelId": "5295d1cc-f865-44c8-9b68-c821dc1ca3cb",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-luna-fast",
+        "displayName": "openai/GPT-5.6 Luna Fast"
+      },
+      "configuredModelId": "b66f0e29-e0c9-45a8-b917-b186797c2993",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-luna-pro",
+        "displayName": "openai/GPT-5.6 Luna Pro"
+      },
+      "configuredModelId": "89a8e80c-f04d-49ec-99de-6e1ad8512189",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-pro",
+        "displayName": "openai/GPT-5.6 Pro"
+      },
+      "configuredModelId": "9f55f1b0-9d55-40d1-9077-ffbae4a583a5",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-sol",
+        "displayName": "openai/GPT-5.6 Sol"
+      },
+      "configuredModelId": "9934265c-47de-44d9-a5fa-1f8c9c4d500f",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-sol-fast",
+        "displayName": "openai/GPT-5.6 Sol Fast"
+      },
+      "configuredModelId": "64e5290e-64db-466f-ba8c-3b7cec396db1",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-sol-pro",
+        "displayName": "openai/GPT-5.6 Sol Pro"
+      },
+      "configuredModelId": "c1de02f8-b390-4044-ac46-8196a2a4fe95",
+      "configuredAt": 1796591213039
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-terra",
+        "displayName": "openai/GPT-5.6 Terra"
+      },
+      "configuredModelId": "4b532579-22de-4c04-94b0-94935e20e1fa",
+      "configuredAt": 1796591213040
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-terra-fast",
+        "displayName": "openai/GPT-5.6 Terra Fast"
+      },
+      "configuredModelId": "a6d0d830-ef26-4e74-8e5b-f579e1fd135c",
+      "configuredAt": 1796591213040
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-terra-pro",
+        "displayName": "openai/GPT-5.6 Terra Pro"
+      },
+      "configuredModelId": "6ca64e1c-8ea8-4ee5-9fb3-098595343f27",
+      "configuredAt": 1796591213040
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-astra",
+        "displayName": "openai/GPT-6 Astra"
+      },
+      "configuredModelId": "af423b6c-dc18-4bb3-90b0-8eeaa5b9e24b",
+      "configuredAt": 1796591213040
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-astra-fast",
+        "displayName": "openai/GPT-6 Astra Fast"
+      },
+      "configuredModelId": "58700407-b342-46ac-8c63-ba3c35a46368",
+      "configuredAt": 1796591213040
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-astra-pro",
+        "displayName": "openai/GPT-6 Astra Pro"
+      },
+      "configuredModelId": "1bfac488-06cb-4109-8662-c45e027dad47",
+      "configuredAt": 1796591213040
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-astra-ultrafast",
+        "displayName": "openai/GPT-6 Astra Ultrafast"
+      },
+      "configuredModelId": "b53ef556-2ccc-4079-82eb-1ef51b14663b",
+      "configuredAt": 1796591213040
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-luna",
+        "displayName": "openai/GPT-6 Luna"
+      },
+      "configuredModelId": "bd2f855f-990c-494a-9592-8163f2880506",
+      "configuredAt": 1796591213041
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-luna-fast",
+        "displayName": "openai/GPT-6 Luna Fast"
+      },
+      "configuredModelId": "51be7c4a-5a56-4552-90d5-d83c0a8ede5d",
+      "configuredAt": 1796591213041
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-luna-pro",
+        "displayName": "openai/GPT-6 Luna Pro"
+      },
+      "configuredModelId": "1a747d2f-00e2-4be6-8fc0-0ff14a2a4587",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-sol",
+        "displayName": "openai/GPT-6 Sol"
+      },
+      "configuredModelId": "7d07675c-3e25-4005-8c8d-c53885184d17",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-sol-fast",
+        "displayName": "openai/GPT-6 Sol Fast"
+      },
+      "configuredModelId": "a92c9e52-bce2-424a-942a-8238326f035f",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-sol-pro",
+        "displayName": "openai/GPT-6 Sol Pro"
+      },
+      "configuredModelId": "239e0321-82ef-4b43-a463-3f052e9e5279",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-sol",
+        "displayName": "openai/GPT-6.1 Sol"
+      },
+      "configuredModelId": "fe8d08b4-bf56-4d86-8dcb-62151abc831d",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-sol-fast",
+        "displayName": "openai/GPT-6.1 Sol Fast"
+      },
+      "configuredModelId": "1e26bd29-f550-44eb-8329-e297234adfaa",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-sol-pro",
+        "displayName": "openai/GPT-6.1 Sol Pro"
+      },
+      "configuredModelId": "5b1de0e5-3191-40de-a7e1-a80aa2dd2f31",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-sol-ultrafast",
+        "displayName": "openai/GPT-6.1 Sol Ultrafast"
+      },
+      "configuredModelId": "43f3143f-3a89-48cf-8596-3dc5967fd755",
+      "configuredAt": 1796591213042
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-terra",
+        "displayName": "openai/GPT-6.1 Terra"
+      },
+      "configuredModelId": "d013b7f1-5044-428e-813e-8c8a33aeb01c",
+      "configuredAt": 1796591213043
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-terra-fast",
+        "displayName": "openai/GPT-6.1 Terra Fast"
+      },
+      "configuredModelId": "b3e936f4-b4fd-4ebf-ab09-65ef286660ad",
+      "configuredAt": 1796591213043
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-terra-pro",
+        "displayName": "openai/GPT-6.1 Terra Pro"
+      },
+      "configuredModelId": "57922e5a-9ad1-407f-a7a4-044c9a39b24d",
+      "configuredAt": 1796591213043
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-audio-1.5",
+        "displayName": "openai/GPT-Audio-1.5"
+      },
+      "configuredModelId": "0e0c0b37-9732-4139-be15-96c18eb5c3b2",
+      "configuredAt": 1796591213043
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/big-pickle",
+        "displayName": "opencode/Big Pickle"
+      },
+      "configuredModelId": "d1d63291-6007-432c-8595-a4d3b5745b7d",
+      "configuredAt": 1796591213044
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/deepseek-v4.1-flash-free",
+        "displayName": "opencode/DeepSeek V4.1 Flash Free"
+      },
+      "configuredModelId": "8218decd-4fa1-451d-8416-66f4d43498e7",
+      "configuredAt": 1796591213044
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/flint-40b-free",
+        "displayName": "opencode/Flint 40B Free"
+      },
+      "configuredModelId": "137e0283-6cec-49f8-b221-4f3927ae8c33",
+      "configuredAt": 1796591213044
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/iceman-free",
+        "displayName": "opencode/Iceman Free"
+      },
+      "configuredModelId": "b14387ef-7a77-44a2-bea1-864aad6ba81c",
+      "configuredAt": 1796591213045
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/mimo-v2.6-flash-free",
+        "displayName": "opencode/MiMo-V2.6-Flash Free"
+      },
+      "configuredModelId": "5646709b-7392-4378-8f48-3466b1384de2",
+      "configuredAt": 1796591213045
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/nemotron-3.5-lightning-free",
+        "displayName": "opencode/Nemotron 3.5 Lightning Free"
+      },
+      "configuredModelId": "6e484d08-977a-4f1f-8f24-05393ab7ea02",
+      "configuredAt": 1796591213045
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/nemotron-3.5-super-vl-free",
+        "displayName": "opencode/Nemotron 3.5 Super VL Free"
+      },
+      "configuredModelId": "df98b5e7-1b28-42c8-a052-6bb8860e3514",
+      "configuredAt": 1796591213045
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.4-flex",
+        "displayName": "openai/GPT-5.4 Flex"
+      },
+      "configuredModelId": "0a3743fc-ea89-4c61-9257-4c5b6c95ef85",
+      "configuredAt": 1796591833735
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.5-flex",
+        "displayName": "openai/GPT-5.5 Flex"
+      },
+      "configuredModelId": "47e520e8-8008-47d1-8b8a-a53ae1133694",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-luna-flex",
+        "displayName": "openai/GPT-5.6 Luna Flex"
+      },
+      "configuredModelId": "8a4e03b0-cd2d-44b2-bbef-7aaf2f50866a",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-sol-flex",
+        "displayName": "openai/GPT-5.6 Sol Flex"
+      },
+      "configuredModelId": "6bf39b67-15f9-4b01-856b-ebad17378966",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-5.6-terra-flex",
+        "displayName": "openai/GPT-5.6 Terra Flex"
+      },
+      "configuredModelId": "041b6d00-55f5-4977-a0d8-96024a779b90",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-astra-flex",
+        "displayName": "openai/GPT-6 Astra Flex"
+      },
+      "configuredModelId": "2117b38a-780d-4283-9c95-2c1615ce9e4f",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-astra-healthcare",
+        "displayName": "openai/GPT-6 Astra Healthcare"
+      },
+      "configuredModelId": "c759d379-9b6a-4bdc-9cc2-da7e7b236aff",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-astra-healthcare-fast",
+        "displayName": "openai/GPT-6 Astra Healthcare Fast"
+      },
+      "configuredModelId": "abaad4c2-cf43-4f1a-949b-335172d56f3f",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-cyber",
+        "displayName": "openai/GPT-6 Cyber"
+      },
+      "configuredModelId": "b115259c-d90c-4308-9234-0aa3b8fc7772",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-luna-flex",
+        "displayName": "openai/GPT-6 Luna Flex"
+      },
+      "configuredModelId": "aeea1969-9362-439b-b4b9-250cfc9ceb4b",
+      "configuredAt": 1796591833736
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6-sol-flex",
+        "displayName": "openai/GPT-6 Sol Flex"
+      },
+      "configuredModelId": "fdab3454-6249-4d65-9d37-0d673f33ac83",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-sol-flex",
+        "displayName": "openai/GPT-6.1 Sol Flex"
+      },
+      "configuredModelId": "09e9a99d-825b-4b2d-bbc5-c950dee546ad",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-sol-healthcare",
+        "displayName": "openai/GPT-6.1 Sol Healthcare"
+      },
+      "configuredModelId": "d9298e13-69cb-4562-ad3a-ab5353670f74",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-sol-healthcare-fast",
+        "displayName": "openai/GPT-6.1 Sol Healthcare Fast"
+      },
+      "configuredModelId": "d4ef5bfc-8592-42f4-8a5d-75dd754e0ae3",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.1-terra-flex",
+        "displayName": "openai/GPT-6.1 Terra Flex"
+      },
+      "configuredModelId": "18bc5f50-719d-41b8-b8e4-bc74bfb9bcf2",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-astra",
+        "displayName": "openai/GPT-6.2 Astra"
+      },
+      "configuredModelId": "a7cc0511-1edc-4b01-b527-26744f49fb4d",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-astra-fast",
+        "displayName": "openai/GPT-6.2 Astra Fast"
+      },
+      "configuredModelId": "dccd510f-61f3-445c-b676-fb5ee843f38b",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-astra-healthcare",
+        "displayName": "openai/GPT-6.2 Astra Healthcare"
+      },
+      "configuredModelId": "c8c8d032-b6e0-412f-b05e-39c96e890296",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-astra-healthcare-fast",
+        "displayName": "openai/GPT-6.2 Astra Healthcare Fast"
+      },
+      "configuredModelId": "2b415218-9738-4a6a-b861-dcc7c335e11c",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-astra-pro",
+        "displayName": "openai/GPT-6.2 Astra Pro"
+      },
+      "configuredModelId": "a8b321e0-d3a2-4d14-8c26-9dc9fecfccec",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-astra-ultrafast",
+        "displayName": "openai/GPT-6.2 Astra Ultrafast"
+      },
+      "configuredModelId": "7c4d8ae9-36c1-4d7a-92ec-0d1110316acf",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-sol",
+        "displayName": "openai/GPT-6.2 Sol"
+      },
+      "configuredModelId": "cd47cf52-a540-4aa7-8544-2842b2604d1b",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-sol-fast",
+        "displayName": "openai/GPT-6.2 Sol Fast"
+      },
+      "configuredModelId": "09604006-ef93-48ed-bf61-7c3102e8c54c",
+      "configuredAt": 1796591833737
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-sol-healthcare",
+        "displayName": "openai/GPT-6.2 Sol Healthcare"
+      },
+      "configuredModelId": "bd7cb542-d07f-41f9-9f09-9e2a69b07ad5",
+      "configuredAt": 1796591833738
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-sol-healthcare-fast",
+        "displayName": "openai/GPT-6.2 Sol Healthcare Fast"
+      },
+      "configuredModelId": "b4d5c8c8-9a8f-4bd5-8d48-fb37f642a372",
+      "configuredAt": 1796591833738
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-sol-pro",
+        "displayName": "openai/GPT-6.2 Sol Pro"
+      },
+      "configuredModelId": "ed85d5d6-d6b9-468d-a7dd-ddb9280a090b",
+      "configuredAt": 1796591833738
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "openai/gpt-6.2-sol-ultrafast",
+        "displayName": "openai/GPT-6.2 Sol Ultrafast"
+      },
+      "configuredModelId": "87154514-b213-4bcb-9cca-32172d8b7250",
+      "configuredAt": 1796591833738
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/hy4-flash-free",
+        "displayName": "opencode/Hy4 flash Free"
+      },
+      "configuredModelId": "6f1eadb3-8b0a-42ff-863e-9e232451b680",
+      "configuredAt": 1796591833738
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/seaglass-alpha-free",
+        "displayName": "opencode/Seaglass Alpha Free"
+      },
+      "configuredModelId": "24d0fcb7-e983-41fe-ac0f-94bf4f5fe794",
+      "configuredAt": 1796591833738
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/subq-savant-1.4-free",
+        "displayName": "opencode/SubQ Savant 1.4 Free"
+      },
+      "configuredModelId": "35af3ab9-99c3-4a1a-8e24-9072c1ec514f",
+      "configuredAt": 1796591833739
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/tidepool-alpha-free",
+        "displayName": "opencode/Tidepool Alpha Free"
+      },
+      "configuredModelId": "d8f15f66-f912-48f9-8ac3-fcb75d092c16",
+      "configuredAt": 1796591833739
+    },
+    {
+      "providerId": "1f5a097a-58d2-4030-9bf3-d3ba18e46a9f",
+      "info": {
+        "id": "opencode/tinsel-alpha-free",
+        "displayName": "opencode/Tinsel Alpha Free"
+      },
+      "configuredModelId": "0ac1900d-3591-492d-982b-a925e0d9ad23",
+      "configuredAt": 1796591833739
+    }
+  ],
+  "backends": {
+    "opencode": {
+      "enabledModels": [
+        "f4094374-8a4e-4058-a69f-e59cefbad42f"
+      ]
+    }
+  },
+  "copilotPlusCatalog": {
+    "models": [
+      {
+        "id": "copilot-plus-flash",
+        "displayName": "Copilot Plus Flash",
+        "description": "The default model: fastest responses and the most quota.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "glm-5.2",
+        "displayName": "GLM-5.2",
+        "description": "A frontier open-weight model.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "glm-5.3-flash",
+        "displayName": "GLM-5.3-Flash",
+        "description": "Fast, cost-efficient coding and long-horizon agent tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4-pro",
+        "displayName": "DeepSeek V4 Pro",
+        "description": "A top-tier model for the hardest reasoning and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "deepseek-v4.1-flash",
+        "displayName": "DeepSeek V4.1 Flash",
+        "description": "Fast multimodal reasoning for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "mimo-v2.6-flash",
+        "displayName": "MiMo V2.6 Flash",
+        "description": "Cost-effective model for everyday use.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text",
+            "image"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 1048576
+        }
+      },
+      {
+        "id": "minimax-m3",
+        "displayName": "MiniMax M3",
+        "description": "Long-context model for coding and agentic tasks.",
+        "toolCall": true,
+        "reasoning": true,
+        "reasoningEfforts": [],
+        "modalities": {
+          "input": [
+            "text"
+          ],
+          "output": [
+            "text"
+          ]
+        },
+        "limits": {
+          "context": 524288
+        }
+      }
+    ],
+    "defaultEnabledIds": [
+      "copilot-plus-flash",
+      "glm-5.3-flash",
+      "deepseek-v4.1-flash"
+    ]
+  },
+  "copilotPlusModelChoices": {},
+  "connectors": [],
+  "customConnectors": [],
+  "miyoConnectionMode": "local",
+  "_keychainVaultId": "8c02ffc6",
+  "settingsVersion": 17
+}
